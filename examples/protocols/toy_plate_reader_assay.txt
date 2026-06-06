@@ -1,0 +1,29 @@
+Toy Plate Reader Assay
+
+This synthetic note is for exercising the protocol clerk. It is not a real
+validated assay.
+
+Materials:
+- Overnight culture, diluted 1:100 into assay medium
+- Assay medium, pre-warmed to 37 °C
+- Vehicle control
+- Positive control compound at 10 uM
+- 96-well clear-bottom plate
+
+Procedure:
+1. Grow starter culture overnight.
+2. Dilute cells 1:100 into pre-warmed assay medium.
+3. Dispense 180 uL diluted cells into each well.
+4. Add 20 uL vehicle or compound to each well.
+5. Include at least three replicate wells per condition.
+6. Incubate plate at 37 °C for 30 min before reading.
+7. Measure absorbance at 600 nm every 10 min for 6 h.
+8. Shake for 10 s before each read.
+9. Stop the assay when desired growth is reached.
+
+Critical notes:
+- Use edge wells only if evaporation controls are included.
+- Confirm the plate reader temperature is stable.
+- The desired growth endpoint is not specified.
+- Do not compare conditions unless blank wells and vehicle controls are present.
+

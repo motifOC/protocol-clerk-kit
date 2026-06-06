@@ -1,0 +1,11 @@
+{
+  "model_url": "http://127.0.0.1:8080/v1/chat/completions",
+  "model": "your-model-id",
+  "temperature": 0.0,
+  "top_p": 0.95,
+  "max_tokens": 2048,
+  "request_timeout_seconds": 300,
+  "chat_template_kwargs": null,
+  "extra_request_fields": {}
+}
+

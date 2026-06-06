@@ -1,0 +1,23 @@
+[
+  {
+    "case_id": "toy_buffer_prep",
+    "inputs": [
+      "examples/protocols/toy_buffer_prep.md"
+    ],
+    "task_note": "Review this protocol for critical parameters, dependencies, ambiguities, and missing details.",
+    "expected_min_steps": 8,
+    "expected_min_materials": 5,
+    "expected_min_critical_lines": 3
+  },
+  {
+    "case_id": "toy_plate_reader_assay",
+    "inputs": [
+      "examples/protocols/toy_plate_reader_assay.txt"
+    ],
+    "task_note": "Review this assay note for phase structure, controls, ambiguous endpoints, and failure modes.",
+    "expected_min_steps": 7,
+    "expected_min_materials": 3,
+    "expected_min_critical_lines": 2
+  }
+]
+
